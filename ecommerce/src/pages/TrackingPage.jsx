@@ -1,5 +1,5 @@
 import Header from "../components/Header";
-import "./trackingPage.css";
+import "./TrackingPage.css";
 import { useParams } from "react-router-dom";
 import axios from "axios";
 import dayjs from "dayjs";
