@@ -73,7 +73,7 @@ export default function Product({ product, loadCart }) {
           opacity: showAddedMessage ? 1 : 0,
         }}
       >
-        <img src="images/icons/checkmark.png" />
+        <img src={CheckmarkIcon} />
         Added
       </div>
 

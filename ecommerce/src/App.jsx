@@ -23,7 +23,7 @@ window.axios = axios;
 // - That's why the code window.axios = axios; lets us use "axios"
 //   anywhere (including in the Conosle).
 
-function App() {
+export default function App() {
   const [cart, setCart] = useState([]);
 
   const loadCart = async () => {
@@ -57,5 +57,3 @@ function App() {
     </>
   );
 }
-
-export default App;
